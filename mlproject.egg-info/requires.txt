@@ -4,3 +4,5 @@ seaborn
 chardet
 scikit-learn
 dill
+xgboost
+catboost
