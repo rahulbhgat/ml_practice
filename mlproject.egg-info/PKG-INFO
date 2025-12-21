@@ -6,6 +6,7 @@ Author-email: rbrb031031@gmail.com
 Requires-Dist: pandas
 Requires-Dist: numpy
 Requires-Dist: seaborn
+Requires-Dist: chardet
 Dynamic: author
 Dynamic: author-email
 Dynamic: requires-dist
